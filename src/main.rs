@@ -20,7 +20,7 @@ fn main() {
     }
 
     let app = gtk::Application::builder()
-        .application_id("org.desider.hello-world")
+        .application_id("io.github.playthe218.hello-world")
         .build();
 
     let options = std::rc::Rc::new(options);
