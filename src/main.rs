@@ -16,7 +16,7 @@ fn main() {
     let options = options::parse();
     if options.kind == 1 {
         eprintln!("desider-hello-world: --type=1 预留（未实现）");
-        return;
+        std::process::exit(1);
     }
 
     let app = gtk::Application::builder()

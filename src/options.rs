@@ -67,6 +67,9 @@ pub fn parse() -> Options {
         } else if arg == "--button" {
             let value = take_value(&args, &mut i, "--button");
             options.buttons = parse_button(&value);
+        } else {
+            eprintln!("desider-hello-world: 未知参数 {arg}（见 --help）");
+            std::process::exit(2);
         }
         i += 1;
     }
