@@ -30,6 +30,13 @@ Requires Rust, GTK 4 and `libdesider` checked out next to this repository
 cargo build --release
 ```
 
+To build the Arch package from this repository (requires `libdesider` checked
+out at `../libdesider`):
+
+```bash
+cd packaging && makepkg -f
+```
+
 ## License
 
 desider-hello-world is licensed under GPL-3.0-or-later. See [LICENSE](LICENSE).
