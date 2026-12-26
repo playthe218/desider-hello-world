@@ -34,7 +34,7 @@ To build the Arch package from this repository (requires `libdesider` checked
 out at `../libdesider`):
 
 ```bash
-cd packaging && makepkg -f
+cd packaging/arch && makepkg -f
 ```
 
 ## License
